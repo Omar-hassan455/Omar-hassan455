@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Omar%20Hassan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Student%20%E2%80%A2%20ML%20%26%20Deep%20Learning%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=58&descSize=16" alt="Omar Hassan banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Omar%20Hassan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Student%20%E2%80%A2%20ML%20and%20Deep%20Learning%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=58&descSize=16" alt="Omar Hassan banner" />
 </p>
 
 <!-- Typing intro -->
@@ -120,10 +120,6 @@ Descriptive and inferential statistical analysis of a real dataset, from EDA to 
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=omarh506070-bot&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=omarh506070-bot&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
 
 ---
