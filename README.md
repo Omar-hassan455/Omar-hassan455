@@ -31,9 +31,9 @@ class Omar:
         return "Building image classifiers and learning something new every week 🚀"
 ```
 
-- 🔭 Working on **deep learning for computer vision** — tree species classification & glaucoma severity grading
+- 🔭 Working on **deep learning for computer vision** — tree species classification, glaucoma severity grading and image retrieval
 - 🌱 Learning **advanced databases (MongoDB)**, image processing & pattern recognition
-- 💬 Ask me about **Python, PyTorch, ML pipelines, or Node.js backends**
+- 💬 Ask me about **Python, TensorFlow/Keras, ML pipelines, or Node.js backends**
 - ⚡ Fun fact: I read a lot of light novels and web novels 📚
 
 ---
@@ -55,6 +55,8 @@ class Omar:
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
@@ -69,9 +71,9 @@ class Omar:
 ### 🌳 Tree Species Classifier
 **Deep Learning final project · Team DL2-02**
 
-A five-class tree classifier built on a CIFAR-100 subset — data pipeline, CNN training, evaluation and a full project report.
+Five-class tree classifier (maple, oak, palm, pine, willow) from CIFAR-100. A custom CNN is compared with a fine-tuned MobileNetV2, which lifts test accuracy from 32% to 62%. Includes Grad-CAM and blur/grayscale robustness tests.
 
-`PyTorch` `CNN` `Computer Vision`
+`TensorFlow` `Keras` `Transfer Learning` `Grad-CAM`
 
 </td>
 <td width="50%" valign="top">
@@ -79,13 +81,23 @@ A five-class tree classifier built on a CIFAR-100 subset — data pipeline, CNN 
 ### 👁️ Glaucoma Severity Classification
 **Medical imaging project**
 
-Classifying glaucoma severity from retinal fundus images using the GLEAM dataset.
+Grades glaucoma severity from 1,200 retinal fundus images (GLEAM dataset). A baseline CNN is compared with a fine-tuned MobileNetV2 using confusion matrices, ROC curves and macro-F1.
 
-`Deep Learning` `Medical Imaging` `Kaggle`
+`TensorFlow` `MobileNetV2` `Medical Imaging`
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🔍 Content-Based Image Retrieval
+**Computer vision project**
+
+A Streamlit app that finds similar images using HSV color histograms, Canny edge descriptors and SIFT keypoint matching, then compares the three methods by speed and Precision@K.
+
+`OpenCV` `SIFT` `Streamlit` `Python`
+
+</td>
 <td width="50%" valign="top">
 
 ### 🧴 Fragrance Co.
@@ -96,18 +108,58 @@ A men's fragrance store with cart, wishlist, a custom perfume builder and dynami
 `Node.js` `Express` `MySQL` `JavaScript`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 📊 Statistics for Data Science
+### 🎮 Video Game Sales Analysis
+**Data science project**
+
+Exploratory analysis of 16,700+ games (Kaggle) to find what makes a game sell: cleaning, missing-value handling and sales trends by platform, genre, region and year.
+
+`Pandas` `Matplotlib` `EDA`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Student Performance Statistics
 **R final project**
 
-Descriptive and inferential statistical analysis of a real dataset, from EDA to hypothesis testing.
+Descriptive and inferential statistics on the UCI student-performance dataset: cleaning, central tendency and dispersion, plots and hypothesis testing.
 
 `R` `Statistics` `Data Analysis`
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍃 MongoDB Labs
+**Advanced Databases course**
+
+Hands-on labs with PyMongo: indexing and query performance, the aggregation framework, transactions, replica sets and sharding.
+
+`MongoDB` `PyMongo` `Replication` `Sharding`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Student Grading System
+**Problem-solving project (C)**
+
+A menu-driven C program to enter grades, sort them, compute averages and min/max, show the A–F distribution and search for a grade.
+
+`C` `Algorithms`
+
+</td>
+</tr>
 </table>
+
+### 🧪 Also in my coursework
+
+- **Image processing labs:** K-means color quantization, Huffman coding, image resizing, filtering and convolution
+- **Deep learning notebooks:** MLP on Fashion-MNIST, optimizer comparisons
+- **Web labs:** Tic-tac-toe in vanilla JS, Node.js form handling
 
 ---
 
