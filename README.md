@@ -6,7 +6,7 @@
 <!-- Typing intro -->
 <p align="center">
   <a href="https://github.com/omarh506070-bot">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Training+CNNs+on+CIFAR-100+%F0%9F%8C%B3;Classifying+retinal+fundus+images+%F0%9F%91%81%EF%B8%8F;Building+full-stack+web+apps+with+Node.js+%E2%9A%A1;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Recognizing+land+use+from+aerial+images+%F0%9F%9B%B0%EF%B8%8F;Classifying+retinal+fundus+images+%F0%9F%91%81%EF%B8%8F;Building+full-stack+web+apps+with+Node.js+%E2%9A%A1;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing SVG" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@ class Omar:
         return "Building image classifiers and learning something new every week 🚀"
 ```
 
-- 🔭 Working on **deep learning for computer vision** — tree species classification, glaucoma severity grading and image retrieval
+- 🔭 Working on **deep learning for computer vision** — aerial land-use recognition, glaucoma severity grading and image retrieval
 - 🌱 Learning **advanced databases (MongoDB)**, image processing & pattern recognition
 - 💬 Ask me about **Python, TensorFlow/Keras, ML pipelines, or Node.js backends**
 - ⚡ Fun fact: I read a lot of light novels and web novels 📚
@@ -68,10 +68,10 @@ class Omar:
 <tr>
 <td width="50%" valign="top">
 
-### 🌳 Tree Species Classifier
-**Deep Learning final project · Team DL2-02**
+### 🛰️ Aerial Land-Use Recognition
+**Deep Learning final project · Team DL2-03**
 
-Five-class tree classifier (maple, oak, palm, pine, willow) from CIFAR-100. A custom CNN is compared with a fine-tuned MobileNetV2, which lifts test accuracy from 32% to 62%. Includes Grad-CAM and blur/grayscale robustness tests.
+Classifies aerial images (agricultural, airplane, baseball diamond, beach, buildings) from UC Merced. A custom CNN and a dilation ablation are compared with MobileNetV2 transfer learning, which reaches 99% test accuracy vs 64%. I led evaluation and analysis: blur/grayscale robustness, Grad-CAM and error analysis.
 
 `TensorFlow` `Keras` `Transfer Learning` `Grad-CAM`
 
