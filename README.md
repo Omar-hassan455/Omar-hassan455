@@ -5,14 +5,14 @@
 
 <!-- Typing intro -->
 <p align="center">
-  <a href="https://github.com/omarh506070-bot">
+  <a href="https://github.com/Omar-hassan455">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Recognizing+land+use+from+aerial+images+%F0%9F%9B%B0%EF%B8%8F;Classifying+retinal+fundus+images+%F0%9F%91%81%EF%B8%8F;Building+full-stack+web+apps+with+Node.js+%E2%9A%A1;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omarh506070-bot&label=Profile%20views&color=2c5364&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/omarh506070-bot?label=Followers&style=flat&color=203a43" alt="followers" />
+  <img src="https://komarev.com/ghpvc/?username=Omar-hassan455&label=Profile%20views&color=2c5364&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/Omar-hassan455?label=Followers&style=flat&color=203a43" alt="followers" />
 </p>
 
 ---
@@ -70,7 +70,7 @@ class Omar:
 <tr>
 <td width="50%" valign="top">
 
-### [🛰️ Aerial Land-Use Recognition](https://github.com/omarh506070-bot/aerial-land-use-cnn)
+### [🛰️ Aerial Land-Use Recognition](https://github.com/Omar-hassan455/aerial-land-use-cnn)
 **Deep Learning final project · Team DL2-03**
 
 Classifies aerial images (agricultural, airplane, baseball diamond, beach, buildings) from UC Merced. A custom CNN and a dilation ablation are compared with MobileNetV2 transfer learning, which reaches 99% test accuracy vs 64%. I led evaluation and analysis: blur/grayscale robustness, Grad-CAM and error analysis.
@@ -80,7 +80,7 @@ Classifies aerial images (agricultural, airplane, baseball diamond, beach, build
 </td>
 <td width="50%" valign="top">
 
-### [👁️ Glaucoma Severity Classification](https://github.com/omarh506070-bot/glaucoma-severity-classification)
+### [👁️ Glaucoma Severity Classification](https://github.com/Omar-hassan455/glaucoma-severity-classification)
 **Deep Learning mini-project · Group G13**
 
 Grades fundus photos as normal, early or advanced glaucoma (1,544 images, Harvard Dataverse). A basic CNN is compared with fine-tuned MobileNetV2, which reaches 79% accuracy and 0.92 ROC-AUC.
@@ -92,7 +92,7 @@ Grades fundus photos as normal, early or advanced glaucoma (1,544 images, Harvar
 <tr>
 <td width="50%" valign="top">
 
-### [🔍 Content-Based Image Retrieval](https://github.com/omarh506070-bot/cbir-image-retrieval)
+### [🔍 Content-Based Image Retrieval](https://github.com/Omar-hassan455/cbir-image-retrieval)
 **Computer vision project**
 
 A Streamlit app that finds similar images using HSV color histograms, Canny edge descriptors and SIFT keypoint matching, then compares the three methods by speed and Precision@K.
@@ -102,7 +102,7 @@ A Streamlit app that finds similar images using HSV color histograms, Canny edge
 </td>
 <td width="50%" valign="top">
 
-### [🧴 Fragrance Co.](https://github.com/omarh506070-bot/fragrance-co)
+### [🧴 Fragrance Co.](https://github.com/Omar-hassan455/fragrance-co)
 **Full-stack e-commerce web app**
 
 A men's fragrance store with cart, wishlist, a custom perfume builder and dynamic profile pages.
@@ -114,7 +114,7 @@ A men's fragrance store with cart, wishlist, a custom perfume builder and dynami
 <tr>
 <td width="50%" valign="top">
 
-### [🎮 Video Game Sales Analysis](https://github.com/omarh506070-bot/video-game-sales-eda)
+### [🎮 Video Game Sales Analysis](https://github.com/Omar-hassan455/video-game-sales-eda)
 **Data science project**
 
 Exploratory analysis of 16,700+ games (Kaggle) to find what makes a game sell: cleaning, missing-value handling and sales trends by platform, genre, region and year.
@@ -146,7 +146,7 @@ Hands-on labs with PyMongo: indexing and query performance, the aggregation fram
 </td>
 <td width="50%" valign="top">
 
-### [🎓 Student Grading System](https://github.com/omarh506070-bot/student-grading-system-c)
+### [🎓 Student Grading System](https://github.com/Omar-hassan455/student-grading-system-c)
 **Problem-solving project (C) · with Mohammed**
 
 A menu-driven C program to enter grades, sort them, compute averages and min/max, show the A–F distribution and search for a grade.
@@ -168,12 +168,12 @@ A menu-driven C program to enter grades, sort them, compute averages and min/max
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=omarh506070-bot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarh506070-bot&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Omar-hassan455&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-hassan455&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=omarh506070-bot&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Omar-hassan455&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -181,7 +181,7 @@ A menu-driven C program to enter grades, sort them, compute averages and min/max
 ## 🤝 Connect with me
 
 <p align="center">
-  <a href="https://github.com/omarh506070-bot"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Omar-hassan455"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <!-- Add your links here, e.g.:
   <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
