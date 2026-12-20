@@ -64,11 +64,13 @@ class Omar:
 
 ## 🚀 Featured projects
 
+<p align="center"><sub>Click a project title to open its repository.</sub></p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛰️ Aerial Land-Use Recognition
+### [🛰️ Aerial Land-Use Recognition](https://github.com/omarh506070-bot/aerial-land-use-cnn)
 **Deep Learning final project · Team DL2-03**
 
 Classifies aerial images (agricultural, airplane, baseball diamond, beach, buildings) from UC Merced. A custom CNN and a dilation ablation are compared with MobileNetV2 transfer learning, which reaches 99% test accuracy vs 64%. I led evaluation and analysis: blur/grayscale robustness, Grad-CAM and error analysis.
@@ -78,10 +80,10 @@ Classifies aerial images (agricultural, airplane, baseball diamond, beach, build
 </td>
 <td width="50%" valign="top">
 
-### 👁️ Glaucoma Severity Classification
-**Medical imaging project**
+### [👁️ Glaucoma Severity Classification](https://github.com/omarh506070-bot/glaucoma-severity-classification)
+**Deep Learning mini-project · Group G13**
 
-Grades glaucoma severity from 1,200 retinal fundus images (GLEAM dataset). A baseline CNN is compared with a fine-tuned MobileNetV2 using confusion matrices, ROC curves and macro-F1.
+Grades fundus photos as normal, early or advanced glaucoma (1,544 images, Harvard Dataverse). A basic CNN is compared with fine-tuned MobileNetV2, which reaches 79% accuracy and 0.92 ROC-AUC.
 
 `TensorFlow` `MobileNetV2` `Medical Imaging`
 
@@ -90,7 +92,7 @@ Grades glaucoma severity from 1,200 retinal fundus images (GLEAM dataset). A bas
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 Content-Based Image Retrieval
+### [🔍 Content-Based Image Retrieval](https://github.com/omarh506070-bot/cbir-image-retrieval)
 **Computer vision project**
 
 A Streamlit app that finds similar images using HSV color histograms, Canny edge descriptors and SIFT keypoint matching, then compares the three methods by speed and Precision@K.
@@ -100,7 +102,7 @@ A Streamlit app that finds similar images using HSV color histograms, Canny edge
 </td>
 <td width="50%" valign="top">
 
-### 🧴 Fragrance Co.
+### [🧴 Fragrance Co.](https://github.com/omarh506070-bot/fragrance-co)
 **Full-stack e-commerce web app**
 
 A men's fragrance store with cart, wishlist, a custom perfume builder and dynamic profile pages.
@@ -112,7 +114,7 @@ A men's fragrance store with cart, wishlist, a custom perfume builder and dynami
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 Video Game Sales Analysis
+### [🎮 Video Game Sales Analysis](https://github.com/omarh506070-bot/video-game-sales-eda)
 **Data science project**
 
 Exploratory analysis of 16,700+ games (Kaggle) to find what makes a game sell: cleaning, missing-value handling and sales trends by platform, genre, region and year.
@@ -144,8 +146,8 @@ Hands-on labs with PyMongo: indexing and query performance, the aggregation fram
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Student Grading System
-**Problem-solving project (C)**
+### [🎓 Student Grading System](https://github.com/omarh506070-bot/student-grading-system-c)
+**Problem-solving project (C) · with Mohammed**
 
 A menu-driven C program to enter grades, sort them, compute averages and min/max, show the A–F distribution and search for a grade.
 
